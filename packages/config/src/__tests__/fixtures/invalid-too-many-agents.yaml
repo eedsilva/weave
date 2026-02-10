@@ -1,0 +1,52 @@
+version: "1"
+team:
+  name: huge
+  agents:
+    - id: a1
+      provider: p
+      model: m
+      prompt: x
+    - id: a2
+      provider: p
+      model: m
+      prompt: x
+    - id: a3
+      provider: p
+      model: m
+      prompt: x
+    - id: a4
+      provider: p
+      model: m
+      prompt: x
+    - id: a5
+      provider: p
+      model: m
+      prompt: x
+    - id: a6
+      provider: p
+      model: m
+      prompt: x
+    - id: a7
+      provider: p
+      model: m
+      prompt: x
+    - id: a8
+      provider: p
+      model: m
+      prompt: x
+    - id: a9
+      provider: p
+      model: m
+      prompt: x
+    - id: a10
+      provider: p
+      model: m
+      prompt: x
+    - id: a11
+      provider: p
+      model: m
+      prompt: x
+providers:
+  - id: p
+    type: openai
+    apiKeyEnv: KEY

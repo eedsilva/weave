@@ -1,0 +1,28 @@
+version: "1"
+team:
+  name: big-team
+  agents:
+    - id: a1
+      provider: p1
+      model: m1
+      prompt: P1
+    - id: a2
+      provider: p1
+      model: m1
+      prompt: P2
+    - id: a3
+      provider: p1
+      model: m1
+      prompt: P3
+    - id: a4
+      provider: p1
+      model: m1
+      prompt: P4
+    - id: a5
+      provider: p1
+      model: m1
+      prompt: P5
+providers:
+  - id: p1
+    type: openai_compatible
+    apiKeyEnv: API_KEY

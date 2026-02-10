@@ -1,0 +1,31 @@
+version: "1"
+team:
+  name: dev-team
+  agents:
+    - id: coder
+      provider: openai
+      model: gpt-4o
+      prompt: You are a senior developer.
+      permissions:
+        shell: false
+        fs_write: true
+        fs_delete: false
+        git: read_only
+      maxTurns: 50
+      tokenBudget: 8000
+    - id: reviewer
+      provider: openai
+      model: gpt-4o-mini
+      promptFile: prompts/reviewer.txt
+      permissions:
+        shell: false
+        fs_write: false
+        fs_delete: false
+        git: read_only
+providers:
+  - id: openai
+    type: openai
+    apiKeyEnv: OPENAI_API_KEY
+session:
+  maxTurns: 100
+  maxTokensPerMinute: 60000

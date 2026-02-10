@@ -1,0 +1,29 @@
+{
+  "name": "@weave/cli",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "weave": "./dist/index.js"
+  },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@weave/config": "workspace:*",
+    "@weave/core": "workspace:*",
+    "@weave/memory": "workspace:*",
+    "@weave/permissions": "workspace:*",
+    "@weave/providers": "workspace:*",
+    "@weave/storage": "workspace:*",
+    "commander": "^12.1.0"
+  }
+}

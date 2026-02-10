@@ -1,0 +1,12 @@
+version: "1"
+team:
+  name: minimal
+  agents:
+    - id: agent1
+      provider: openai
+      model: gpt-4o-mini
+      prompt: You are a helpful assistant.
+providers:
+  - id: openai
+    type: openai
+    apiKeyEnv: OPENAI_API_KEY

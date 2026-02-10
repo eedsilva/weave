@@ -1,0 +1,11 @@
+version: "1"
+team:
+  name: bad
+  agents:
+    - provider: openai
+      model: gpt-4o
+      prompt: Hi
+providers:
+  - id: openai
+    type: openai
+    apiKeyEnv: OPENAI_API_KEY

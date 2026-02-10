@@ -1,0 +1,8 @@
+version: 1
+team:
+  name: x
+  agents:
+    - id: a1
+      provider: p1
+      model: m1
+      prompt: "unclosed quote

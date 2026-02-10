@@ -1,0 +1,15 @@
+version: "1"
+team:
+  name: bad
+  agents:
+    - id: a1
+      provider: openai
+      model: m
+      prompt: x
+providers:
+  - id: openai
+    type: openai
+    apiKeyEnv: KEY1
+  - id: openai
+    type: anthropic
+    apiKeyEnv: KEY2
